@@ -22,4 +22,3 @@ Start free — 10 requests/day.
 
 Gumroad: https://amygraphics.gumroad.com/l/mcp-pro
 
-Solana USDC: `8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ`
